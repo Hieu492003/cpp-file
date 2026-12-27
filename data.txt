@@ -1,0 +1,6 @@
+1 Nguyên Văn A;CNTT 20-04;8.3
+2 Nguyễn Văn B;CNTT 20-04;4.0
+3 Nguyễn Văn C; CNTT 20-04;9.0
+Nguyễn Văn D;CNTT 20-04;10
+Nguyễn Văn D;CNTT 20-04;10
+Nguyễn Văn D;CNTT 20-04;10

@@ -1,0 +1,23 @@
+M01 32.5 38.7% Bình thường
+M02 41.0 48.8% Tải cao
+M03 9.5 11.3% Ít dùng
+M04 60.0 71.4% Cần bảo trì
+M05 40.0 47.6% Tải cao
+M06 LỖI
+M07 10.0 11.9% Cần bảo trì
+M08 LỖI
+M09 12.5 14.9% Bình thường
+M10 39.9 47.5% Bình thường
+M11 LỖI
+M12 0.0 0.0% Ít dùng
+Số dòng hợp lệ: 9
+Số dòng lỗi: 3
+Tổng giờ: 245.4
+Trung bình giờ mỗi máy: 27.27
+Tổng số lần báo lỗi: 22
+Máy dùng nhiều nhất: M04 (60.0 giờ)
+Máy dùng ít nhất: M12 (0.0 giờ)
+Cần bảo trì: 2
+Tải cao: 2
+Ít dùng: 2
+Bình thường: 3

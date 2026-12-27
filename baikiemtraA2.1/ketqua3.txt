@@ -1,0 +1,7 @@
+E01 LỖI
+E02 LỖI
+E03 LỖI
+E04 LỖI
+Số dòng hợp lệ: 0
+Số dòng lỗi: 4
+Không có dòng hợp lệ để thống kê.

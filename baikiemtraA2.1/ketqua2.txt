@@ -1,0 +1,16 @@
+T01 0.0 0.0% Ít dùng
+T02 10.0 11.9% Bình thường
+T03 40.0 47.6% Tải cao
+T04 84.0 100.0% Tải cao
+T05 10.0 11.9% Cần bảo trì
+Số dòng hợp lệ: 5
+Số dòng lỗi: 0
+Tổng giờ: 144.0
+Trung bình giờ mỗi máy: 28.80
+Tổng số lần báo lỗi: 9
+Máy dùng nhiều nhất: T04 (84.0 giờ)
+Máy dùng ít nhất: T01 (0.0 giờ)
+Cần bảo trì: 1
+Tải cao: 2
+Ít dùng: 1
+Bình thường: 1
