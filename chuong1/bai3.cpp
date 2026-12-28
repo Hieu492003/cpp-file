@@ -5,6 +5,7 @@ Viết một chương trình tính tổng thuế bán hàng trên một giỏ h�
 Thuế tiểu bang là 4%, thuế quận là 2%.
 */
 #include <iostream>
+#include <iomanip>
 
 using namespace std;
 
@@ -19,6 +20,7 @@ int main()
     double tongThue = tienThueTieuBang + tienThueQuan;
     double tongTien = GIA_HANG + tongThue;
 
+    cout << fixed << setprecision(2);
     cout << "Gia hang: $" << GIA_HANG << endl;
     cout << "Thue tieu bang: $" << tienThueTieuBang << endl;
     cout << "Thue quan: $" << tienThueQuan << endl;
